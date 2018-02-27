@@ -1,8 +1,8 @@
 
-   // to check status
-git status
-   //to add
-git add 
+   // to check status           
+git status           
+   //to add          
+git add          
    // to add updated or deleted files
 git add -u
   // to commit
