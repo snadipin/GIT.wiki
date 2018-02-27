@@ -1,18 +1,18 @@
 
    // to check status           
-git status           
+**git status **          
    //to add          
-git add          
-   // to add updated or deleted files
-git add -u
-  // to commit
-git commit -m "oraganize"
-  // to undo actions
-git checkout 
-git reset --hard HEAD~1
-//entire log  
-git log
+**git add   **       
+   // to add updated or deleted files          
+**git add -u   **           
+  // to commit               
+**git commit -m "oraganize" **                 
+  // to undo actions                
+**git checkout                      **
+**git reset --hard HEAD~1  **                    
+//entire log                         
+**git log**                    
 
-// difference
+// difference                       
 
-git diff HEAD~1..HEAD
+**git diff HEAD~1..HEAD  **             
